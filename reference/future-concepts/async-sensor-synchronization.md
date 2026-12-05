@@ -26,5 +26,5 @@ Not implemented today:
 
 ## Source Artifacts
 
-- [/Users/zachshallbetter/Downloads/async_sensor_synchronization.html](/Users/zachshallbetter/Downloads/async_sensor_synchronization.html)
-- [/Users/zachshallbetter/Projects/Perception/docs/live-deployment-architecture.md](/Users/zachshallbetter/Projects/Perception/docs/live-deployment-architecture.md)
+- `async_sensor_synchronization.html`
+- [docs/live-deployment-architecture.md](../../docs/live-deployment-architecture.md)

@@ -236,8 +236,8 @@ Until those conditions are met:
 - update only sequence status and summary artifacts
 - keep the canonical paper text unchanged
 - move broader interpretation, new domain ideas, and architecture extrapolations into:
-  - [reference/future-concepts/README.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/README.md)
-  - [paper/patents/README.md](/Users/zachshallbetter/Projects/Perception/paper/patents/README.md)
+  - [reference/future-concepts/README.md](../reference/future-concepts/README.md)
+  - [paper/patents/README.md](../paper/patents/README.md)
 
 This is the required guardrail for `real-audio-seq-*`, `real-sensor-seq-*`, and any future bounded chain.
 

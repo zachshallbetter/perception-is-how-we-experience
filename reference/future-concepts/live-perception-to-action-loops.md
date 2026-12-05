@@ -30,6 +30,6 @@ Not implemented today:
 
 ## Source Artifacts
 
-- [/Users/zachshallbetter/Downloads/concert_realtime_lighting_sync.py](/Users/zachshallbetter/Downloads/concert_realtime_lighting_sync.py)
-- [/Users/zachshallbetter/Downloads/realtime_music_visualization.py](/Users/zachshallbetter/Downloads/realtime_music_visualization.py)
-- [/Users/zachshallbetter/Projects/Perception/docs/live-deployment-architecture.md](/Users/zachshallbetter/Projects/Perception/docs/live-deployment-architecture.md)
+- `concert_realtime_lighting_sync.py`
+- `realtime_music_visualization.py`
+- [docs/live-deployment-architecture.md](../../docs/live-deployment-architecture.md)

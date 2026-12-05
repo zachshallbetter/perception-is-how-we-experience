@@ -4,8 +4,8 @@ This document summarizes the completed bounded sequence reports and packaged evi
 
 Current authority boundary:
 
-- **Canonical paper evidence** lives under [paper/sections](file:///Users/zachshallbetter/Projects/Perception/paper/sections).
-- **Packaged result artifacts** live under [paper/figures/generated/results_package](file:///Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package).
+- **Canonical paper evidence** lives under [paper/sections](../paper/sections).
+- **Packaged result artifacts** live under [paper/figures/generated/results_package](../paper/figures/generated/results_package).
 - **This file** is an operator-facing synthesis of completed summary files, not a replacement for the canonical Results section.
 
 ## Summary State
@@ -22,8 +22,8 @@ As of the current completed reports:
 
 Canonical packaged continual-learning evidence remains centered on the tuned 6-seed Titan result described in:
 
-- [paper/sections/06-results.md](file:///Users/zachshallbetter/Projects/Perception/paper/sections/06-results.md)
-- [paper/figures/generated/results_package/real_data/real_data_status.json](file:///Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/real_data/real_data_status.json)
+- [paper/sections/06-results.md](../paper/sections/06-results.md)
+- [paper/figures/generated/results_package/real_data/real_data_status.json](../paper/figures/generated/results_package/real_data/real_data_status.json)
 
 Current paper-primary multiseed result:
 
@@ -42,7 +42,7 @@ The completed synthetic sensor routing ladder remains the strongest perception-s
 
 - `canonical-dominant`
 
-Key completed branch gaps from [paper/sections/06-results.md](file:///Users/zachshallbetter/Projects/Perception/paper/sections/06-results.md):
+Key completed branch gaps from [paper/sections/06-results.md](../paper/sections/06-results.md):
 
 - baseline: `+0.4583`
 - capacity-matched baseline: `+0.3767`
@@ -68,7 +68,7 @@ This result is completed and reportable, but still synthetic. It is not the same
 
 Bootstrap audio evidence comes from:
 
-- [results/real_audio_sequence_summaries/real-audio-seq-001-report.json](file:///Users/zachshallbetter/Projects/Perception/results/real_audio_sequence_summaries/real-audio-seq-001-report.json)
+- `results/real_audio_sequence_summaries/real-audio-seq-001-report.json`
 
 Completed result:
 
@@ -83,7 +83,7 @@ Interpretation:
 
 Bootstrap sensor evidence comes from:
 
-- [results/real_sensor_sequence_summaries/real-seq-004-report.json](file:///Users/zachshallbetter/Projects/Perception/results/real_sensor_sequence_summaries/real-seq-004-report.json)
+- `results/real_sensor_sequence_summaries/real-seq-004-report.json`
 
 Completed result:
 
@@ -98,7 +98,7 @@ Interpretation:
 
 The first promotable integrated real-audio sequence is:
 
-- [results/real_audio_sequence_summaries/real-audio-seq-003-report.json](file:///Users/zachshallbetter/Projects/Perception/results/real_audio_sequence_summaries/real-audio-seq-003-report.json)
+- `results/real_audio_sequence_summaries/real-audio-seq-003-report.json`
 
 This sequence is:
 
@@ -211,9 +211,9 @@ They are not baseline completion work anymore.
 
 ## 9. Relevant Source Files
 
-- [paper/sections/06-results.md](file:///Users/zachshallbetter/Projects/Perception/paper/sections/06-results.md)
-- [paper/sections/07-discussion.md](file:///Users/zachshallbetter/Projects/Perception/paper/sections/07-discussion.md)
-- [paper/figures/generated/results_package/real_data/real_data_status.json](file:///Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/real_data/real_data_status.json)
-- [results/real_audio_sequence_summaries/real-audio-seq-001-report.json](file:///Users/zachshallbetter/Projects/Perception/results/real_audio_sequence_summaries/real-audio-seq-001-report.json)
-- [results/real_audio_sequence_summaries/real-audio-seq-003-report.json](file:///Users/zachshallbetter/Projects/Perception/results/real_audio_sequence_summaries/real-audio-seq-003-report.json)
-- [results/real_sensor_sequence_summaries/real-seq-004-report.json](file:///Users/zachshallbetter/Projects/Perception/results/real_sensor_sequence_summaries/real-seq-004-report.json)
+- [paper/sections/06-results.md](../paper/sections/06-results.md)
+- [paper/sections/07-discussion.md](../paper/sections/07-discussion.md)
+- [paper/figures/generated/results_package/real_data/real_data_status.json](../paper/figures/generated/results_package/real_data/real_data_status.json)
+- `results/real_audio_sequence_summaries/real-audio-seq-001-report.json`
+- `results/real_audio_sequence_summaries/real-audio-seq-003-report.json`
+- `results/real_sensor_sequence_summaries/real-seq-004-report.json`

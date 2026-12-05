@@ -27,5 +27,5 @@ Useful future directions:
 
 ## Source Artifacts
 
-- [/Users/zachshallbetter/Downloads/modality_selection_framework.html](/Users/zachshallbetter/Downloads/modality_selection_framework.html)
-- [/Users/zachshallbetter/Downloads/modality_importance_analysis.py](/Users/zachshallbetter/Downloads/modality_importance_analysis.py)
+- `modality_selection_framework.html`
+- `modality_importance_analysis.py`

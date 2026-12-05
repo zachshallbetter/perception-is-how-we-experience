@@ -4,15 +4,15 @@ We report a code-aligned continual-learning result progression on Split-CIFAR-10
 
 Generated paper assets for this section are packaged under `paper/figures/generated/results_package/`:
 
-- [table_results_overview.png](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/table_results_overview.png)
-- [figure_phase_progression.png](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/figure_phase_progression.png)
-- [figure_tuned_core_multiseed.png](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/figure_tuned_core_multiseed.png)
-- [figure_bwt_sweep_ranked.png](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/figure_bwt_sweep_ranked.png)
-- [figure_real_data_evidence.png](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/figure_real_data_evidence.png)
-- [captions.md](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/captions.md)
-- [latex_results_package.tex](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/latex_results_package.tex)
-- [package_manifest.json](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/package_manifest.json)
-- [real_data_status.json](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/real_data/real_data_status.json)
+- [table_results_overview.png](../figures/generated/results_package/table_results_overview.png)
+- [figure_phase_progression.png](../figures/generated/results_package/figure_phase_progression.png)
+- [figure_tuned_core_multiseed.png](../figures/generated/results_package/figure_tuned_core_multiseed.png)
+- [figure_bwt_sweep_ranked.png](../figures/generated/results_package/figure_bwt_sweep_ranked.png)
+- [figure_real_data_evidence.png](../figures/generated/results_package/figure_real_data_evidence.png)
+- [captions.md](../figures/generated/results_package/captions.md)
+- [latex_results_package.tex](../figures/generated/results_package/latex_results_package.tex)
+- [package_manifest.json](../figures/generated/results_package/package_manifest.json)
+- [real_data_status.json](../figures/generated/results_package/real_data/real_data_status.json)
 
 At present, the packaged quantitative story is still centered on the continual-learning lane. The completed `sensor_streaming` routing ladder is the current perception-side evidence path. It now includes the baseline, capacity-matched control, leave-one-out branches, corruption branch, and all three single-modality noise branches.
 

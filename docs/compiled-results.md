@@ -4,9 +4,9 @@ This document concatenates the current completed result lanes into one operator-
 
 It is a convenience artifact, not a new authority source. Canonical claim files remain:
 
-- [paper/sections/06-results.md](/Users/zachshallbetter/Projects/Perception/paper/sections/06-results.md)
-- [paper/figures/generated/results_package](file:///Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package)
-- [docs/completed-summary-analysis.md](/Users/zachshallbetter/Projects/Perception/docs/completed-summary-analysis.md)
+- [paper/sections/06-results.md](../paper/sections/06-results.md)
+- [paper/figures/generated/results_package](../paper/figures/generated/results_package)
+- [docs/completed-summary-analysis.md](completed-summary-analysis.md)
 
 ## Summary
 
@@ -175,8 +175,8 @@ Across the completed program:
 
 ## 7. Source Files
 
-- [paper/sections/06-results.md](/Users/zachshallbetter/Projects/Perception/paper/sections/06-results.md)
-- [docs/completed-summary-analysis.md](/Users/zachshallbetter/Projects/Perception/docs/completed-summary-analysis.md)
-- [paper/figures/generated/results_package/real_data/real_data_status.json](file:///Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/real_data/real_data_status.json)
-- [paper/figures/generated/results_package/real_data/real_audio_evidence.csv](file:///Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/real_data/real_audio_evidence.csv)
-- [paper/figures/generated/results_package/real_data/real_sensor_evidence.csv](file:///Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/real_data/real_sensor_evidence.csv)
+- [paper/sections/06-results.md](../paper/sections/06-results.md)
+- [docs/completed-summary-analysis.md](completed-summary-analysis.md)
+- [paper/figures/generated/results_package/real_data/real_data_status.json](../paper/figures/generated/results_package/real_data/real_data_status.json)
+- [paper/figures/generated/results_package/real_data/real_audio_evidence.csv](../paper/figures/generated/results_package/real_data/real_audio_evidence.csv)
+- [paper/figures/generated/results_package/real_data/real_sensor_evidence.csv](../paper/figures/generated/results_package/real_data/real_sensor_evidence.csv)

@@ -3,12 +3,12 @@
 This document describes what Sensory Perceiver would need in a live environment, beyond offline training and evaluation.
 
 Related files:
-- [README.md](/Users/zachshallbetter/Projects/Perception/README.md)
-- [productization-roadmap.md](/Users/zachshallbetter/Projects/Perception/docs/productization-roadmap.md)
-- [live-system-contract.md](/Users/zachshallbetter/Projects/Perception/docs/live-system-contract.md)
-- [core.py](/Users/zachshallbetter/Projects/Perception/src/models/core.py)
-- [inference.py](/Users/zachshallbetter/Projects/Perception/src/services/inference.py)
-- [live_schema.py](/Users/zachshallbetter/Projects/Perception/src/runtime/live_schema.py)
+- [README.md](../README.md)
+- [productization-roadmap.md](productization-roadmap.md)
+- [live-system-contract.md](live-system-contract.md)
+- [core.py](../src/models/core.py)
+- [inference.py](../src/services/inference.py)
+- [live_schema.py](../src/runtime/live_schema.py)
 
 The goal is not "run the paper continuously." The goal is to turn the current architecture and evidence into a bounded, auditable perception service that can:
 

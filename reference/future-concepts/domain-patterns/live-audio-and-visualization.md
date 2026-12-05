@@ -19,8 +19,8 @@ This domain illustrates:
 
 ## Source Artifacts
 
-- [/Users/zachshallbetter/Downloads/concert_audio_perceiver.html](/Users/zachshallbetter/Downloads/concert_audio_perceiver.html)
-- [/Users/zachshallbetter/Downloads/percussion_tower_onset_detection.py](/Users/zachshallbetter/Downloads/percussion_tower_onset_detection.py)
-- [/Users/zachshallbetter/Downloads/concert_realtime_lighting_sync.py](/Users/zachshallbetter/Downloads/concert_realtime_lighting_sync.py)
-- [/Users/zachshallbetter/Downloads/realtime_music_visualization.py](/Users/zachshallbetter/Downloads/realtime_music_visualization.py)
-- [/Users/zachshallbetter/Downloads/perceiver_io_specification.py](/Users/zachshallbetter/Downloads/perceiver_io_specification.py)
+- `concert_audio_perceiver.html`
+- `percussion_tower_onset_detection.py`
+- `concert_realtime_lighting_sync.py`
+- `realtime_music_visualization.py`
+- `perceiver_io_specification.py`

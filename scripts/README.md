@@ -237,14 +237,14 @@ bash scripts/real_audio_sequence_status.sh real-audio-seq-001
 Install the project LaTeX toolchain on macOS.
 
 ```bash
-/Users/zachshallbetter/Projects/Perception/scripts/install_latex_toolchain.sh
+./scripts/install_latex_toolchain.sh
 ```
 
 ### `build_latex_paper.sh`
 Build the PDF manuscript from the canonical LaTeX sources.
 
 ```bash
-/Users/zachshallbetter/Projects/Perception/scripts/build_latex_paper.sh
+./scripts/build_latex_paper.sh
 ```
 
 ### `sync_titan_real_results.sh`

@@ -33,5 +33,5 @@ Not implemented today:
 
 ## Source Artifacts
 
-- [/Users/zachshallbetter/Downloads/hierarchical_6_modality_perceiver.py](/Users/zachshallbetter/Downloads/hierarchical_6_modality_perceiver.py)
-- [/Users/zachshallbetter/Projects/Perception/paper/sections/03-related-work.md](/Users/zachshallbetter/Projects/Perception/paper/sections/03-related-work.md)
+- `hierarchical_6_modality_perceiver.py`
+- [paper/sections/03-related-work.md](../../paper/sections/03-related-work.md)

@@ -29,7 +29,7 @@ Zach. Sole author of this paper. Goal: refine, validate, and publish.
 | C3 | CRITICAL | ✅ FIXED | Conv2d contradiction — Abstract/Intro updated to accurately describe Conv2d front-end |
 | C4 | CRITICAL | ✅ FIXED | CDP missing `1/√d_k` — corrected; Hebbian/sleep conflation removed; committed to NT-Xent |
 | C5 | CRITICAL | ✅ FIXED | Background placeholders filled (Rosenblatt 1958, LeCun 1998, GWT) |
-| M1 | MAJOR | 🟡 PARTIAL | Real results: baseline (CIL 5.02%, BWT −53.6%) + tuned (CIL 5.16%, BWT −57.6%) on Split-CIFAR-100. Full benchmarking vs. EWC/GEM/PackNet on complete 50-task split required before submission |
+| M1 | MAJOR | 🟡 PARTIAL | Real results: early baseline (CIL 5.02%, BWT −53.6%); current tuned-core 6-seed mean CIL 23.96%, BWT −30.39% on Split-CIFAR-100 (docs/COMPLETE_RESULTS_ANALYSIS_FINAL.md). Full benchmarking vs. EWC/GEM/PackNet on complete 50-task split required before submission |
 | M2 | MAJOR | ✅ FIXED | PerceiverTower tensor shape — added `flatten(start_dim=1)` before MLP |
 | M3 | MAJOR | ✅ FIXED | Missing imports (`DropPath`, `register_model`) added; unused imports removed |
 | M4 | MAJOR | ✅ FIXED | Hebbian/contrastive conflation resolved — committed to NT-Xent throughout |

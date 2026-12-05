@@ -162,7 +162,7 @@ The general architectural claim is therefore:
 - the shared core should learn cross-modal relationships,
 - and replay should re-enter through the towers so those semantics do not drift during continual learning.
 
-Broader domain-specific tower examples and future live-system specializations are tracked outside the canonical paper lane under [reference/future-concepts/README.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/README.md). They should be read as **Conceptual** unless and until they are implemented and evidenced in this repository.
+Broader domain-specific tower examples and future live-system specializations are tracked outside the canonical paper lane under [reference/future-concepts/README.md](../reference/future-concepts/README.md). They should be read as **Conceptual** unless and until they are implemented and evidenced in this repository.
 
 Important implementation boundary:
 - in the current codebase, these towers share one `PerceiverTower` family with modality-specific configuration
@@ -188,10 +188,10 @@ Those three modalities are one benchmark instance, not the universal definition 
 Core model implementation: `src/models/core.py`.
 
 Source files:
-- [core.py](/Users/zachshallbetter/Projects/Perception/src/models/core.py)
-- [mime_cases.py](/Users/zachshallbetter/Projects/Perception/src/runtime/mime_cases.py)
-- [contracts.py](/Users/zachshallbetter/Projects/Perception/src/runtime/contracts.py)
-- [training_service.py](/Users/zachshallbetter/Projects/Perception/src/services/training_service.py)
+- [core.py](../src/models/core.py)
+- [mime_cases.py](../src/runtime/mime_cases.py)
+- [contracts.py](../src/runtime/contracts.py)
+- [training_service.py](../src/services/training_service.py)
 
 ```mermaid
 flowchart LR
@@ -298,7 +298,7 @@ Implemented in dataloader factory:
 
 Real benchmark ingestion is now bounded explicitly. Bootstrap real-data paths exist for WISDM and Speech Commands, and the integrated canonical sequences have now completed cleanly on both lanes: `real-audio-seq-003` for the bounded audio lineup and `real-sensor-seq-002` for the bounded sensor lineup. The active lineups now include HF-backed replacements `fsd50k` and `realworld_har`, while the older `audioset` and `ubiqlog` options remain deferred outside the active chain.
 
-External benchmark sources are tracked in [real-sensor-datasets.md](/Users/zachshallbetter/Projects/Perception/docs/real-sensor-datasets.md), including:
+External benchmark sources are tracked in [real-sensor-datasets.md](../docs/real-sensor-datasets.md), including:
 - [WISDM](https://archive.ics.uci.edu/dataset/507/wisdm%2Bsmartphone%2Band%2Bsmartwatch%2Bactivity%2Band%2Bbiometrics%2Bdataset)
 - [Speech Commands](https://huggingface.co/datasets/google/speech_commands)
 - [ESC-50](https://github.com/karolpiczak/ESC-50)
@@ -430,15 +430,15 @@ We report a code-aligned continual-learning result progression on Split-CIFAR-10
 
 Generated paper assets for this section are packaged under `paper/figures/generated/results_package/`:
 
-- [table_results_overview.png](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/table_results_overview.png)
-- [figure_phase_progression.png](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/figure_phase_progression.png)
-- [figure_tuned_core_multiseed.png](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/figure_tuned_core_multiseed.png)
-- [figure_bwt_sweep_ranked.png](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/figure_bwt_sweep_ranked.png)
-- [figure_real_data_evidence.png](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/figure_real_data_evidence.png)
-- [captions.md](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/captions.md)
-- [latex_results_package.tex](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/latex_results_package.tex)
-- [package_manifest.json](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/package_manifest.json)
-- [real_data_status.json](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package/real_data/real_data_status.json)
+- [table_results_overview.png](figures/generated/results_package/table_results_overview.png)
+- [figure_phase_progression.png](figures/generated/results_package/figure_phase_progression.png)
+- [figure_tuned_core_multiseed.png](figures/generated/results_package/figure_tuned_core_multiseed.png)
+- [figure_bwt_sweep_ranked.png](figures/generated/results_package/figure_bwt_sweep_ranked.png)
+- [figure_real_data_evidence.png](figures/generated/results_package/figure_real_data_evidence.png)
+- [captions.md](figures/generated/results_package/captions.md)
+- [latex_results_package.tex](figures/generated/results_package/latex_results_package.tex)
+- [package_manifest.json](figures/generated/results_package/package_manifest.json)
+- [real_data_status.json](figures/generated/results_package/real_data/real_data_status.json)
 
 At present, the packaged quantitative story is still centered on the continual-learning lane. The completed `sensor_streaming` routing ladder is the current perception-side evidence path. It now includes the baseline, capacity-matched control, leave-one-out branches, corruption branch, and all three single-modality noise branches.
 
@@ -742,7 +742,7 @@ The present implementation still has to earn that result across more real datase
 
 ## 7.10 Future-Use Concept Layer
 
-The repository now also maintains a non-canonical future-use concept layer under [reference/future-concepts/README.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/README.md). That material captures reusable tower patterns, hierarchical grouping ideas, dynamic modality composition, synchronization strategies, and domain examples such as security, healthcare, robotics, smart home, and live audio systems.
+The repository now also maintains a non-canonical future-use concept layer under [reference/future-concepts/README.md](../reference/future-concepts/README.md). That material captures reusable tower patterns, hierarchical grouping ideas, dynamic modality composition, synchronization strategies, and domain examples such as security, healthcare, robotics, smart home, and live audio systems.
 
 That layer is intentionally **Conceptual** rather than **Evidenced**. Its purpose is to preserve useful architecture and invention ideas without letting them muddy the current paper. Those ideas may be valuable future implementation targets or patent candidates, but they should not be read as present-tense empirical claims until they are promoted through the same implementation and evidence gates used elsewhere in the repository.
 # Conclusion

@@ -3,10 +3,10 @@
 This document defines the bounded real-data lineup that is currently integrated into the repository and Titan supervisors.
 
 Canonical file links:
-- [README.md](/Users/zachshallbetter/Projects/Perception/README.md)
-- [training-guide.md](/Users/zachshallbetter/Projects/Perception/docs/training-guide.md)
-- [paper/sections/05-experiments.md](/Users/zachshallbetter/Projects/Perception/paper/sections/05-experiments.md)
-- [paper/sections/06-results.md](/Users/zachshallbetter/Projects/Perception/paper/sections/06-results.md)
+- [README.md](../README.md)
+- [training-guide.md](training-guide.md)
+- [paper/sections/05-experiments.md](../paper/sections/05-experiments.md)
+- [paper/sections/06-results.md](../paper/sections/06-results.md)
 
 ## External Dataset Sources
 

@@ -29,7 +29,7 @@ The general architectural claim is therefore:
 - the shared core should learn cross-modal relationships,
 - and replay should re-enter through the towers so those semantics do not drift during continual learning.
 
-Broader domain-specific tower examples and future live-system specializations are tracked outside the canonical paper lane under [reference/future-concepts/README.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/README.md). They should be read as **Conceptual** unless and until they are implemented and evidenced in this repository.
+Broader domain-specific tower examples and future live-system specializations are tracked outside the canonical paper lane under [reference/future-concepts/README.md](../../reference/future-concepts/README.md). They should be read as **Conceptual** unless and until they are implemented and evidenced in this repository.
 
 Important implementation boundary:
 - in the current codebase, these towers share one `PerceiverTower` family with modality-specific configuration
@@ -55,10 +55,10 @@ Those three modalities are one benchmark instance, not the universal definition 
 Core model implementation: `src/models/core.py`.
 
 Source files:
-- [core.py](/Users/zachshallbetter/Projects/Perception/src/models/core.py)
-- [mime_cases.py](/Users/zachshallbetter/Projects/Perception/src/runtime/mime_cases.py)
-- [contracts.py](/Users/zachshallbetter/Projects/Perception/src/runtime/contracts.py)
-- [training_service.py](/Users/zachshallbetter/Projects/Perception/src/services/training_service.py)
+- [core.py](../../src/models/core.py)
+- [mime_cases.py](../../src/runtime/mime_cases.py)
+- [contracts.py](../../src/runtime/contracts.py)
+- [training_service.py](../../src/services/training_service.py)
 
 ```mermaid
 flowchart LR
@@ -165,7 +165,7 @@ Implemented in dataloader factory:
 
 Real benchmark ingestion is now bounded explicitly. Bootstrap real-data paths exist for WISDM and Speech Commands, and the integrated canonical sequences have now completed cleanly on both lanes: `real-audio-seq-003` for the bounded audio lineup and `real-sensor-seq-002` for the bounded sensor lineup. The active lineups now include HF-backed replacements `fsd50k` and `realworld_har`, while the older `audioset` and `ubiqlog` options remain deferred outside the active chain.
 
-External benchmark sources are tracked in [real-sensor-datasets.md](/Users/zachshallbetter/Projects/Perception/docs/real-sensor-datasets.md), including:
+External benchmark sources are tracked in [real-sensor-datasets.md](../../docs/real-sensor-datasets.md), including:
 - [WISDM](https://archive.ics.uci.edu/dataset/507/wisdm%2Bsmartphone%2Band%2Bsmartwatch%2Bactivity%2Band%2Bbiometrics%2Bdataset)
 - [Speech Commands](https://huggingface.co/datasets/google/speech_commands)
 - [ESC-50](https://github.com/karolpiczak/ESC-50)

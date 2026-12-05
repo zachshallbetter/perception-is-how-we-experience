@@ -136,6 +136,6 @@ The present implementation still has to earn that result across more real datase
 
 ## 7.10 Future-Use Concept Layer
 
-The repository now also maintains a non-canonical future-use concept layer under [reference/future-concepts/README.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/README.md). That material captures reusable tower patterns, hierarchical grouping ideas, dynamic modality composition, synchronization strategies, and domain examples such as security, healthcare, robotics, smart home, and live audio systems.
+The repository now also maintains a non-canonical future-use concept layer under [reference/future-concepts/README.md](../../reference/future-concepts/README.md). That material captures reusable tower patterns, hierarchical grouping ideas, dynamic modality composition, synchronization strategies, and domain examples such as security, healthcare, robotics, smart home, and live audio systems.
 
 That layer is intentionally **Conceptual** rather than **Evidenced**. Its purpose is to preserve useful architecture and invention ideas without letting them muddy the current paper. Those ideas may be valuable future implementation targets or patent candidates, but they should not be read as present-tense empirical claims until they are promoted through the same implementation and evidence gates used elsewhere in the repository.

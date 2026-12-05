@@ -30,18 +30,18 @@ Authoritative files for current paper claims:
 - **Implemented**: present in the current code path
 - **Evidenced**: backed by packaged results or completed reports
 - **Conceptual**: architecture pattern not yet promoted into the canonical paper
-- **Patent candidate**: novelty-oriented idea tracked in [paper/patents](/Users/zachshallbetter/Projects/Perception/paper/patents)
+- **Patent candidate**: novelty-oriented idea tracked in [paper/patents](../patents)
 - **Blocked / open problem**: not runnable or not defined enough
 
-Additional future-use design material lives under [reference/future-concepts/README.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/README.md) and must not be treated as canonical evidence.
+Additional future-use design material lives under [reference/future-concepts/README.md](../../reference/future-concepts/README.md) and must not be treated as canonical evidence.
 
 ## Recommended Reading Paths
 
 If you want:
 
-- the shortest current claim surface: read [01-abstract.md](/Users/zachshallbetter/Projects/Perception/paper/sections/01-abstract.md), [06-results.md](/Users/zachshallbetter/Projects/Perception/paper/sections/06-results.md), and [07-discussion.md](/Users/zachshallbetter/Projects/Perception/paper/sections/07-discussion.md)
-- the implementation boundary and honesty constraints: read [00-implementation-status-matrix.md](/Users/zachshallbetter/Projects/Perception/paper/sections/00-implementation-status-matrix.md) and [10-concept-implementation-audit.md](/Users/zachshallbetter/Projects/Perception/paper/sections/10-concept-implementation-audit.md)
-- the broader user/product interpretation: pair the paper with [Paper Overview.md](/Users/zachshallbetter/Projects/Perception/paper/Paper%20Overview.md), [README.md](/Users/zachshallbetter/Projects/Perception/README.md), and [productization-roadmap.md](/Users/zachshallbetter/Projects/Perception/docs/productization-roadmap.md)
+- the shortest current claim surface: read [01-abstract.md](01-abstract.md), [06-results.md](06-results.md), and [07-discussion.md](07-discussion.md)
+- the implementation boundary and honesty constraints: read [00-implementation-status-matrix.md](00-implementation-status-matrix.md) and [10-concept-implementation-audit.md](10-concept-implementation-audit.md)
+- the broader user/product interpretation: pair the paper with [Paper Overview.md](../Paper%20Overview.md), [README.md](../../README.md), and [productization-roadmap.md](../../docs/productization-roadmap.md)
 
 ## Monolith Generation Policy
 

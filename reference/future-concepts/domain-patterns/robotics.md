@@ -39,5 +39,5 @@ The most credible first robotics promotion path is:
 
 ## Source Artifacts
 
-- [/Users/zachshallbetter/Downloads/hierarchical_6_modality_perceiver.py](/Users/zachshallbetter/Downloads/hierarchical_6_modality_perceiver.py)
-- [/Users/zachshallbetter/Downloads/dynamic_modality_composition.py](/Users/zachshallbetter/Downloads/dynamic_modality_composition.py)
+- `hierarchical_6_modality_perceiver.py`
+- `dynamic_modality_composition.py`

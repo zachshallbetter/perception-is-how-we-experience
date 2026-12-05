@@ -30,6 +30,6 @@ Not evidenced today:
 
 ## Source Artifacts
 
-- [/Users/zachshallbetter/Downloads/early_fusion_vs_towers_analysis.html](/Users/zachshallbetter/Downloads/early_fusion_vs_towers_analysis.html)
-- [/Users/zachshallbetter/Downloads/multimodal_tower_integration.html](/Users/zachshallbetter/Downloads/multimodal_tower_integration.html)
-- [/Users/zachshallbetter/Downloads/multimodal_integration.html](/Users/zachshallbetter/Downloads/multimodal_integration.html)
+- `early_fusion_vs_towers_analysis.html`
+- `multimodal_tower_integration.html`
+- `multimodal_integration.html`

@@ -34,16 +34,16 @@ Domain examples should only appear in the canonical paper as brief future-use fr
 
 Reusable future-use material now belongs under the concept library:
 
-- [future-concepts/README.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/README.md)
-- [domain-patterns/security-monitoring.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/domain-patterns/security-monitoring.md)
-- [domain-patterns/healthcare-wearables.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/domain-patterns/healthcare-wearables.md)
-- [domain-patterns/robotics.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/domain-patterns/robotics.md)
-- [domain-patterns/smart-home.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/domain-patterns/smart-home.md)
-- [domain-patterns/live-audio-and-visualization.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/domain-patterns/live-audio-and-visualization.md)
+- [future-concepts/README.md](../../reference/future-concepts/README.md)
+- [domain-patterns/security-monitoring.md](../../reference/future-concepts/domain-patterns/security-monitoring.md)
+- [domain-patterns/healthcare-wearables.md](../../reference/future-concepts/domain-patterns/healthcare-wearables.md)
+- [domain-patterns/robotics.md](../../reference/future-concepts/domain-patterns/robotics.md)
+- [domain-patterns/smart-home.md](../../reference/future-concepts/domain-patterns/smart-home.md)
+- [domain-patterns/live-audio-and-visualization.md](../../reference/future-concepts/domain-patterns/live-audio-and-visualization.md)
 
 Novelty-oriented versions of those ideas belong under:
 
-- [paper/patents/README.md](/Users/zachshallbetter/Projects/Perception/paper/patents/README.md)
+- [paper/patents/README.md](../patents/README.md)
 
 ## Promotion Rule
 

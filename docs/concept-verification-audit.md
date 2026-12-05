@@ -3,11 +3,11 @@
 This document verifies the major concept families in the repository against the current evidence base and identifies the shortest improvement path for each one.
 
 Use it with:
-- [Paper Overview.md](/Users/zachshallbetter/Projects/Perception/paper/Paper%20Overview.md)
-- [00-implementation-status-matrix.md](/Users/zachshallbetter/Projects/Perception/paper/sections/00-implementation-status-matrix.md)
-- [10-concept-implementation-audit.md](/Users/zachshallbetter/Projects/Perception/paper/sections/10-concept-implementation-audit.md)
-- [reference/future-concepts/README.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/README.md)
-- [paper/patents/README.md](/Users/zachshallbetter/Projects/Perception/paper/patents/README.md)
+- [Paper Overview.md](../paper/Paper%20Overview.md)
+- [00-implementation-status-matrix.md](../paper/sections/00-implementation-status-matrix.md)
+- [10-concept-implementation-audit.md](../paper/sections/10-concept-implementation-audit.md)
+- [reference/future-concepts/README.md](../reference/future-concepts/README.md)
+- [paper/patents/README.md](../paper/patents/README.md)
 
 ## Labels
 

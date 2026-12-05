@@ -19,6 +19,6 @@ This domain tests:
 
 ## Source Artifacts
 
-- [/Users/zachshallbetter/Downloads/security_camera_tower_design.html](/Users/zachshallbetter/Downloads/security_camera_tower_design.html)
-- [/Users/zachshallbetter/Downloads/camera_tower_sketch.py](/Users/zachshallbetter/Downloads/camera_tower_sketch.py)
-- [/Users/zachshallbetter/Downloads/thermal_camera_addition.html](/Users/zachshallbetter/Downloads/thermal_camera_addition.html)
+- `security_camera_tower_design.html`
+- `camera_tower_sketch.py`
+- `thermal_camera_addition.html`

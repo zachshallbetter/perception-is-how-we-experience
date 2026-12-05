@@ -1,20 +1,20 @@
 # Paper
 
-This overview tracks the authoritative paper corpus under [paper/sections](/Users/zachshallbetter/Projects/Perception/paper/sections) and the generated results package under [paper/figures/generated/results_package](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package).
+This overview tracks the authoritative paper corpus under [paper/sections](sections) and the generated results package under [paper/figures/generated/results_package](figures/generated/results_package).
 
 ## Canonical Authority Model
 
 Authoritative claim files:
-- [00-implementation-status-matrix.md](/Users/zachshallbetter/Projects/Perception/paper/sections/00-implementation-status-matrix.md)
-- [01-abstract.md](/Users/zachshallbetter/Projects/Perception/paper/sections/01-abstract.md)
-- [02-introduction.md](/Users/zachshallbetter/Projects/Perception/paper/sections/02-introduction.md)
-- [03-related-work.md](/Users/zachshallbetter/Projects/Perception/paper/sections/03-related-work.md)
-- [04-methods.md](/Users/zachshallbetter/Projects/Perception/paper/sections/04-methods.md)
-- [05-experiments.md](/Users/zachshallbetter/Projects/Perception/paper/sections/05-experiments.md)
-- [06-results.md](/Users/zachshallbetter/Projects/Perception/paper/sections/06-results.md)
-- [07-discussion.md](/Users/zachshallbetter/Projects/Perception/paper/sections/07-discussion.md)
-- [08-conclusion.md](/Users/zachshallbetter/Projects/Perception/paper/sections/08-conclusion.md)
-- [10-concept-implementation-audit.md](/Users/zachshallbetter/Projects/Perception/paper/sections/10-concept-implementation-audit.md)
+- [00-implementation-status-matrix.md](sections/00-implementation-status-matrix.md)
+- [01-abstract.md](sections/01-abstract.md)
+- [02-introduction.md](sections/02-introduction.md)
+- [03-related-work.md](sections/03-related-work.md)
+- [04-methods.md](sections/04-methods.md)
+- [05-experiments.md](sections/05-experiments.md)
+- [06-results.md](sections/06-results.md)
+- [07-discussion.md](sections/07-discussion.md)
+- [08-conclusion.md](sections/08-conclusion.md)
+- [10-concept-implementation-audit.md](sections/10-concept-implementation-audit.md)
 
 `paper/sections/09-examples.md` is illustrative and non-empirical.
 
@@ -32,10 +32,10 @@ Authoritative claim files:
 - **Implemented**: present in the current code path
 - **Evidenced**: backed by packaged results or completed reports
 - **Conceptual**: design idea or architecture pattern not yet promoted into the canonical paper
-- **Patent candidate**: novelty-oriented idea tracked separately under [paper/patents](/Users/zachshallbetter/Projects/Perception/paper/patents)
+- **Patent candidate**: novelty-oriented idea tracked separately under [paper/patents](patents)
 - **Blocked / open problem**: not runnable or not defined enough
 
-Conceptual architecture extensions and domain examples now live under [reference/future-concepts/README.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/README.md). They are useful for future implementation and IP work, but they are not current paper evidence unless promoted by the implementation and results gates.
+Conceptual architecture extensions and domain examples now live under [reference/future-concepts/README.md](../reference/future-concepts/README.md). They are useful for future implementation and IP work, but they are not current paper evidence unless promoted by the implementation and results gates.
 
 ## Promotion Workflow
 
@@ -46,7 +46,7 @@ Promotion into the canonical paper requires:
 1. a bounded sequence report with status `completed`
 2. no blocked entries in that report
 3. all expected result artifacts present
-4. a successful rebuild of the canonical package under [paper/figures/generated/results_package](/Users/zachshallbetter/Projects/Perception/paper/figures/generated/results_package)
+4. a successful rebuild of the canonical package under [paper/figures/generated/results_package](figures/generated/results_package)
 
 If a sequence blocks or fails, it should update:
 
@@ -60,15 +60,15 @@ It should **not** update the canonical Results or Discussion sections until the 
 
 If you want to understand the paper quickly, read:
 
-1. [01-abstract.md](/Users/zachshallbetter/Projects/Perception/paper/sections/01-abstract.md)
-2. [02-introduction.md](/Users/zachshallbetter/Projects/Perception/paper/sections/02-introduction.md)
-3. [06-results.md](/Users/zachshallbetter/Projects/Perception/paper/sections/06-results.md)
-4. [07-discussion.md](/Users/zachshallbetter/Projects/Perception/paper/sections/07-discussion.md)
+1. [01-abstract.md](sections/01-abstract.md)
+2. [02-introduction.md](sections/02-introduction.md)
+3. [06-results.md](sections/06-results.md)
+4. [07-discussion.md](sections/07-discussion.md)
 
 If you want to understand what a user or product team can actually do with the results, pair the paper with:
 
-- [README.md](/Users/zachshallbetter/Projects/Perception/README.md)
-- [productization-roadmap.md](/Users/zachshallbetter/Projects/Perception/docs/productization-roadmap.md)
+- [README.md](../README.md)
+- [productization-roadmap.md](../docs/productization-roadmap.md)
 
 ## Story Map
 

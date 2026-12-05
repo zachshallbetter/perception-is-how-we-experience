@@ -71,9 +71,9 @@ This is more than project hygiene. It may be the deeper systems principle behind
 
 Implemented today:
 
-- typed modality identity at the runtime boundary in [/Users/zachshallbetter/Projects/Perception/src/runtime/mime_cases.py](/Users/zachshallbetter/Projects/Perception/src/runtime/mime_cases.py)
-- tower-first multimodal architecture in [/Users/zachshallbetter/Projects/Perception/src/models/core.py](/Users/zachshallbetter/Projects/Perception/src/models/core.py)
-- bounded supervisors for audio and sensor evidence lanes under [/Users/zachshallbetter/Projects/Perception/scripts](/Users/zachshallbetter/Projects/Perception/scripts)
+- typed modality identity at the runtime boundary in [src/runtime/mime_cases.py](../../src/runtime/mime_cases.py)
+- tower-first multimodal architecture in [src/models/core.py](../../src/models/core.py)
+- bounded supervisors for audio and sensor evidence lanes under [scripts](../../scripts)
 - explicit authority split between canonical paper, docs, future concepts, and patent notes
 
 Not yet promoted as paper truth:
@@ -243,7 +243,7 @@ The bucket structure implies:
 - the hypothesis has clear limits
 - the hypothesis is not yet explanatory enough on its own
 
-The next scientific step is therefore not another broad benchmark sweep. It is the bounded probe campaign documented in [real-sensor-distinction-probes.md](/Users/zachshallbetter/Projects/Perception/docs/real-sensor-distinction-probes.md), which tests whether positive, neutral, and negative datasets separate by modality dependence, redundancy, and brittleness under targeted drop/noise perturbations.
+The next scientific step is therefore not another broad benchmark sweep. It is the bounded probe campaign documented in [real-sensor-distinction-probes.md](../../docs/real-sensor-distinction-probes.md), which tests whether positive, neutral, and negative datasets separate by modality dependence, redundancy, and brittleness under targeted drop/noise perturbations.
 
 ## Strongest Defensible Scientific Claim
 
@@ -280,7 +280,7 @@ Potentially relevant to:
 
 ## Source Artifacts
 
-- [/Users/zachshallbetter/Downloads/sensory_perceiver_general_towers.html](/Users/zachshallbetter/Downloads/sensory_perceiver_general_towers.html)
-- [/Users/zachshallbetter/Downloads/early_fusion_vs_towers_analysis.html](/Users/zachshallbetter/Downloads/early_fusion_vs_towers_analysis.html)
-- [/Users/zachshallbetter/Downloads/replay_data_flow_interactive.html](/Users/zachshallbetter/Downloads/replay_data_flow_interactive.html)
-- [/Users/zachshallbetter/Downloads/async_sensor_synchronization.html](/Users/zachshallbetter/Downloads/async_sensor_synchronization.html)
+- `sensory_perceiver_general_towers.html`
+- `early_fusion_vs_towers_analysis.html`
+- `replay_data_flow_interactive.html`
+- `async_sensor_synchronization.html`

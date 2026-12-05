@@ -177,7 +177,7 @@ Do not use it to:
 
 ## Source Artifacts
 
-- [/Users/zachshallbetter/Downloads/SENSORY_MODALITY_FRAMEWORK.md](/Users/zachshallbetter/Downloads/SENSORY_MODALITY_FRAMEWORK.md)
-- [/Users/zachshallbetter/Projects/Perception/reference/sensor-types/Sensor References.md](/Users/zachshallbetter/Projects/Perception/reference/sensor-types/Sensor%20References.md)
-- [/Users/zachshallbetter/Projects/Perception/reference/future-concepts/towers-and-modality-semantics.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/towers-and-modality-semantics.md)
-- [/Users/zachshallbetter/Projects/Perception/reference/future-concepts/distinction-and-separation.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/distinction-and-separation.md)
+- `SENSORY_MODALITY_FRAMEWORK.md`
+- `reference/sensor-types/Sensor References.md` (local reference, not committed)
+- [reference/future-concepts/towers-and-modality-semantics.md](towers-and-modality-semantics.md)
+- [reference/future-concepts/distinction-and-separation.md](distinction-and-separation.md)

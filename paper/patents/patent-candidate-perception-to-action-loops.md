@@ -9,5 +9,5 @@
 - **Disclosure risk**: medium to high
 
 Related artifacts:
-- [/Users/zachshallbetter/Downloads/concert_realtime_lighting_sync.py](/Users/zachshallbetter/Downloads/concert_realtime_lighting_sync.py)
-- [/Users/zachshallbetter/Downloads/realtime_music_visualization.py](/Users/zachshallbetter/Downloads/realtime_music_visualization.py)
+- `concert_realtime_lighting_sync.py`
+- `realtime_music_visualization.py`

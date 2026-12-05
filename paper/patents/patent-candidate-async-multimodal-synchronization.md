@@ -9,5 +9,5 @@
 - **Disclosure risk**: medium
 
 Related artifacts:
-- [/Users/zachshallbetter/Downloads/async_sensor_synchronization.html](/Users/zachshallbetter/Downloads/async_sensor_synchronization.html)
-- [/Users/zachshallbetter/Projects/Perception/docs/live-system-contract.md](/Users/zachshallbetter/Projects/Perception/docs/live-system-contract.md)
+- `async_sensor_synchronization.html`
+- [docs/live-system-contract.md](../../docs/live-system-contract.md)

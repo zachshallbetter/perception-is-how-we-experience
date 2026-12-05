@@ -38,5 +38,5 @@ The most credible first healthcare promotion path is:
 
 ## Source Artifacts
 
-- [/Users/zachshallbetter/Projects/Perception/reference/sensor-types/Sensor References/Interoception.md](/Users/zachshallbetter/Projects/Perception/reference/sensor-types/Sensor%20References/Interoception%201ac760f264f144859d34418a5de0a4af.md)
-- [/Users/zachshallbetter/Projects/Perception/reference/sensor-types/Sensor References/Proprioception.md](/Users/zachshallbetter/Projects/Perception/reference/sensor-types/Sensor%20References/Proprioception%20d722fb4b0fb7479185fd9d45614a94a7.md)
+- `reference/sensor-types/Sensor References/Interoception 1ac760f264f144859d34418a5de0a4af.md` (local reference, not committed)
+- `reference/sensor-types/Sensor References/Proprioception d722fb4b0fb7479185fd9d45614a94a7.md` (local reference, not committed)

@@ -9,5 +9,5 @@
 - **Disclosure risk**: high if described as already implemented
 
 Related artifacts:
-- [/Users/zachshallbetter/Downloads/dynamic_modality_composition.py](/Users/zachshallbetter/Downloads/dynamic_modality_composition.py)
-- [/Users/zachshallbetter/Downloads/modality_selection_framework.html](/Users/zachshallbetter/Downloads/modality_selection_framework.html)
+- `dynamic_modality_composition.py`
+- `modality_selection_framework.html`

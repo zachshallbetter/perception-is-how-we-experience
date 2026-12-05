@@ -7,6 +7,8 @@ Sensory Perceiver is a research codebase for machine perception under continual 
 - typed runtime contracts and service-layer entrypoints,
 - Titan-oriented experiment automation and paper packaging.
 
+The repository is named after its paper, *Perception Is How We Experience* (sources in `paper/`). Status: research code, not a packaged library or product.
+
 ## What This Project Is
 
 Sensory Perceiver is a research system for machine perception. It is designed around the idea that a perceptual model should:
@@ -19,8 +21,8 @@ Sensory Perceiver is a research system for machine perception. It is designed ar
 In this repository, that broader idea appears in two coupled layers:
 
 1. **Perception architecture**
-   - modality-specific towers plus shared cross-modal attention in [core.py](/Users/zachshallbetter/Projects/Perception/src/models/core.py)
-   - canonical MIME-style modality registry for `sensor_streaming` in [mime_cases.py](/Users/zachshallbetter/Projects/Perception/src/runtime/mime_cases.py)
+   - modality-specific towers plus shared cross-modal attention in [core.py](src/models/core.py)
+   - canonical MIME-style modality registry for `sensor_streaming` in [mime_cases.py](src/runtime/mime_cases.py)
    - one current synthetic benchmark instance built around `smartwatch`, `room_env`, and `robot_arm`
 
 2. **Continual-learning evidence path**
@@ -130,7 +132,9 @@ If the current claims continue to hold, the practical use of this repository is 
 
 The strongest present user-facing takeaway is therefore architectural and operational: how to structure a perception system so it can ingest typed sensory inputs and adapt over time without immediately collapsing old competence.
 
-## What Users Actually Get
+## Intended Applications
+
+None of the applications below is demonstrated in this repository; they describe what the design is aimed at, and the evidence so far is limited to the results listed under Current Canonical Results.
 
 If the current evidence continues to hold, the user-facing result is not "a paper benchmark" or "better MIME strings." The user-facing result is a perception system that can:
 
@@ -162,7 +166,7 @@ The mechanisms in this repository exist to support that user outcome:
 
 The current repository should still be read as a design reference and research platform, not a drop-in finished product. But the intended user result is clear: a system that can perceive the world through multiple channels and keep improving without constantly starting over.
 
-## Example User Stories
+## Example Use Cases (not implemented)
 
 - A home monitoring user wants a system that can distinguish normal movement, distress, and inactivity by combining room audio, pose, and wearable signals.
 - A rehab or sports user wants long-term movement tracking that learns their evolving baseline without forgetting earlier sessions.
@@ -186,18 +190,18 @@ The current repository should still be read as a design reference and research p
 
 If you are orienting yourself to the project, read in this order:
 
-1. [README.md](/Users/zachshallbetter/Projects/Perception/README.md) for project scope and operating model.
-2. [docs/README.md](/Users/zachshallbetter/Projects/Perception/docs/README.md) for the documentation map.
-3. [docs/productization-roadmap.md](/Users/zachshallbetter/Projects/Perception/docs/productization-roadmap.md) for the path from research result to usable system.
-4. [docs/live-deployment-architecture.md](/Users/zachshallbetter/Projects/Perception/docs/live-deployment-architecture.md) for the concrete live-system interpretation of the current architecture.
-5. [docs/training-guide.md](/Users/zachshallbetter/Projects/Perception/docs/training-guide.md) for the canonical Titan workflow.
-6. [docs/completed-summary-analysis.md](/Users/zachshallbetter/Projects/Perception/docs/completed-summary-analysis.md) for the current completed evidence state and why the current paper-grade experiment program is now complete.
-7. [docs/concept-verification-audit.md](/Users/zachshallbetter/Projects/Perception/docs/concept-verification-audit.md) for the current truth level of each major concept and what still needs improvement.
-8. [docs/compiled-results.md](/Users/zachshallbetter/Projects/Perception/docs/compiled-results.md) for one concatenated view of the completed result lanes.
-9. [docs/strategic-next-questions.md](/Users/zachshallbetter/Projects/Perception/docs/strategic-next-questions.md) for what is strategically worth running after canonical completion.
-10. [docs/sensor-mime-experiment-plan.md](/Users/zachshallbetter/Projects/Perception/docs/sensor-mime-experiment-plan.md) for the current perception-side evidence ladder.
-11. [paper/sections/README.md](/Users/zachshallbetter/Projects/Perception/paper/sections/README.md), [paper/sections/06-results.md](/Users/zachshallbetter/Projects/Perception/paper/sections/06-results.md), and [paper/sections/07-discussion.md](/Users/zachshallbetter/Projects/Perception/paper/sections/07-discussion.md) for the current paper-aligned claim surface.
-12. [reference/future-concepts/README.md](/Users/zachshallbetter/Projects/Perception/reference/future-concepts/README.md) for reusable multimodal design patterns that are intentionally non-canonical.
+1. [README.md](README.md) for project scope and operating model.
+2. [docs/README.md](docs/README.md) for the documentation map.
+3. [docs/productization-roadmap.md](docs/productization-roadmap.md) for the path from research result to usable system.
+4. [docs/live-deployment-architecture.md](docs/live-deployment-architecture.md) for the concrete live-system interpretation of the current architecture.
+5. [docs/training-guide.md](docs/training-guide.md) for the canonical Titan workflow.
+6. [docs/completed-summary-analysis.md](docs/completed-summary-analysis.md) for the current completed evidence state and why the current paper-grade experiment program is now complete.
+7. [docs/concept-verification-audit.md](docs/concept-verification-audit.md) for the current truth level of each major concept and what still needs improvement.
+8. [docs/compiled-results.md](docs/compiled-results.md) for one concatenated view of the completed result lanes.
+9. [docs/strategic-next-questions.md](docs/strategic-next-questions.md) for what is strategically worth running after canonical completion.
+10. [docs/sensor-mime-experiment-plan.md](docs/sensor-mime-experiment-plan.md) for the current perception-side evidence ladder.
+11. [paper/sections/README.md](paper/sections/README.md), [paper/sections/06-results.md](paper/sections/06-results.md), and [paper/sections/07-discussion.md](paper/sections/07-discussion.md) for the current paper-aligned claim surface.
+12. [reference/future-concepts/README.md](reference/future-concepts/README.md) for reusable multimodal design patterns that are intentionally non-canonical.
 
 ## Concept Map
 
@@ -221,6 +225,20 @@ pip install -r requirements.txt
 ```
 
 Baseline wrappers should stay on `transformers` 4.x, but that dependency should live in a separate baseline environment. The core training environment does not require `transformers`.
+
+2. Run a short training job:
+```bash
+python -m src.train --experiment continual --dataset split_cifar --epochs 1 --output_dir results/smoke_train
+```
+
+3. Evaluate a checkpoint:
+```bash
+python -m src.eval --checkpoint results/smoke_train/best_model.pt --experiment continual --dataset split_cifar --output_file results/smoke_train/eval_results.json
+```
+
+### Titan campaigns
+
+The launchers below assume the Titan GPU host and its Python environments (`/ai/envs/...`); adjust `CORE_PYTHON`, `BASELINE_PYTHON` and `PYTHON_BIN` for your machine.
 
 Canonical 3-GPU paper launch:
 ```bash
@@ -283,16 +301,6 @@ Live watch mode:
 bash scripts/titan_remote_dashboard.sh --watch 60
 ```
 
-2. Run a short training job:
-```bash
-python -m src.train --experiment continual --dataset split_cifar --epochs 1 --output_dir results/smoke_train
-```
-
-3. Evaluate a checkpoint:
-```bash
-python -m src.eval --checkpoint results/smoke_train/best_model.pt --experiment continual --dataset split_cifar --output_file results/smoke_train/eval_results.json
-```
-
 ## Validation
 
 Run runtime/service checks before longer jobs:
@@ -337,7 +345,7 @@ The strongest validated conclusion remains replay-centric:
 - Sensor-streaming MIME input cases are defined in `docs/sensor-streaming-mime-cases.md` and `src/runtime/mime_cases.py`.
 - Sensor/MIME follow-on experiments can now be driven by a bounded Titan-local supervisor rather than a manual queue, with results recorded under `results/sensor_sequence_summaries/`.
 - Continual `src.train` jobs follow the dataset benchmark task count by default. Split-CIFAR-100 and Permuted MNIST therefore run 20 sequential tasks unless `--continual_task_count` is overridden.
-- Use a separate environment for baselines and install [requirements-baselines.txt](/Users/zachshallbetter/Projects/Perception/requirements-baselines.txt) there.
+- Use a separate environment for baselines and install [requirements-baselines.txt](requirements-baselines.txt) there.
 
 ## License
 

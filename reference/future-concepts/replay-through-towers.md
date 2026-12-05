@@ -31,5 +31,5 @@ Strongly evidenced in the current continual-learning lane:
 
 ## Source Artifacts
 
-- [/Users/zachshallbetter/Downloads/replay_data_flow_interactive.html](/Users/zachshallbetter/Downloads/replay_data_flow_interactive.html)
-- [/Users/zachshallbetter/Projects/Perception/paper/sections/06-results.md](/Users/zachshallbetter/Projects/Perception/paper/sections/06-results.md)
+- `replay_data_flow_interactive.html`
+- [paper/sections/06-results.md](../../paper/sections/06-results.md)

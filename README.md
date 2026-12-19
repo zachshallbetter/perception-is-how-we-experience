@@ -1,6 +1,11 @@
 # Sensory Perceiver
 
-Sensory Perceiver is a research codebase for machine perception under continual adaptation. The repository combines:
+**Study machine perception under continual adaptation.** The research code combines modality-specific towers, cross-modal attention, and replay-aware continual learning.
+
+[![Release](https://img.shields.io/github/v/release/zachshallbetter/perception-is-how-we-experience?label=release)](https://github.com/zachshallbetter/perception-is-how-we-experience/releases/latest) <br>
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+The repository combines:
 - modality-specific towers,
 - shared cross-modal attention,
 - replay-aware continual-learning workflows,
